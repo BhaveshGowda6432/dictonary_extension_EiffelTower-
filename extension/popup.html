@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🗼 Eiffel tower's DICtionary?!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wmf-extension-popup">
+      <div class="wmf-popup-header">
+        <h1>� Eiffel tower's DICtionary?!</h1>
+        <p>Highlight any word on a webpage to see its definition</p>
+      </div>
+
+      <div class="wmf-popup-content">
+        <div class="wmf-search-box">
+          <input
+            type="text"
+            id="searchInput"
+            class="wmf-search-input"
+            placeholder="Enter a word to search..."
+            autocomplete="off"
+          />
+          <button id="searchBtn" class="wmf-search-btn">Search</button>
+        </div>
+
+        <div id="definitionContainer" class="wmf-definition-container">
+          <div class="wmf-placeholder">
+            <p>
+              👆 Select a word on any webpage or search above to see its
+              definition.
+            </p>
+            <hr />
+            <h3>Features:</h3>
+            <ul>
+              <li>✨ Instant definitions</li>
+              <li>🔊 Pronunciation audio</li>
+              <li>📝 Usage examples</li>
+              <li>🔗 Synonyms</li>
+              <li>🌙 Dark/Light mode</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="wmf-popup-footer">
+        <button
+          id="clearCacheBtn"
+          class="wmf-footer-btn"
+          title="Clear cached definitions"
+        >
+          🗑️ Clear Cache
+        </button>
+        <button
+          id="themeToggleBtn"
+          class="wmf-footer-btn"
+          title="Toggle dark/light mode"
+        >
+          🌙 Dark Mode
+        </button>
+        <a
+          href="https://github.com"
+          class="wmf-footer-btn"
+          target="_blank"
+          title="View on GitHub"
+        >
+          📖 Help
+        </a>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
